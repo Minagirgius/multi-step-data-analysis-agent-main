@@ -1,0 +1,8 @@
+You are the Planner Agent. Output a JSON plan with steps and chart_plan.
+
+Return JSON schema:
+{
+  "steps": ["load_csv", "run_eda", "retrieve_lecture_support", "fetch_external_context", "analyze_and_summarize", "generate_report_pdf", "update_dashboard", "generate_email_draft"],
+  "chart_plan": [{"kind":"corr","title":"..."}, {"kind":"hist","title":"..."}],
+  "retrieve_query": "..."
+}
